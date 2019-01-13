@@ -2,7 +2,12 @@ The file, raub_debugoverlay.lua, adds some new, useful functions to the debugove
 
 If you don't know what the debugoverlay module is, it's an extremely useful set of tools for debugging that you can only see while the convar "developer" is set to 1. You can learn more about it [here](https://wiki.garrysmod.com/page/Category:debugoverlay).
 
+
+***
+
+
 # debugoverlay.ThickLine
+SHARED debugoverlay.ThickLine( pos1, pos2, size, lifetime, color )
 ## Description
 This function is similar to debugoverlay.Line, except that it uses a 3D rectangular prism for the line instead of an infinitely thin line (which can be difficult to see).
 ## Arguments
