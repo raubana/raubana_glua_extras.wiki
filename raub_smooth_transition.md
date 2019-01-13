@@ -1,4 +1,4 @@
-The file, raub_smooth_transition.lua, adds a new class called SMOOTH_TRANS for easily managing transition effects.
+The file, raub_smooth_transition.lua, adds a new class called SMOOTH_TRANS for easily managing transition effects. Using these can add an extra layer of polish to an addon or gamemode.
 
 ***
 
