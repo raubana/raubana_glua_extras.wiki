@@ -16,7 +16,7 @@ This creates a new instance of the SMOOTH_TRANS class.
 # SMOOTH_TRANS:Update
 CLIENT SMOOTH_TRANS:Update( [systime] )
 ## Description
-This updates the instance. This must be called before attempting to call GetPercent.
+This updates the transition. This must be called before attempting to call GetPercent.
 ## Arguments
 * [systime] : Number
 
@@ -25,14 +25,14 @@ This updates the instance. This must be called before attempting to call GetPerc
 # SMOOTH_TRANS:Reset
 CLIENT SMOOTH_TRANS:Reset()
 ## Description
-This moves the instance directly to a stable state, which depends on the direction the instance is set to move.
+This moves the transition directly to a stable state, which depends on the direction the transition is set to move.
 
 ***
 
 # SMOOTH_TRANS:GetPercent
 CLIENT SMOOTH_TRANS:GetPercent()
 ## Description
-This returns the percentage of this transition instance, which is from 0 to 1. The instance will move this value depending on its duration and direction.
+This returns the position of this transition as a value from 0 to 1.
 ## Returns
 * p : Number
 
@@ -50,8 +50,8 @@ This returns the number of seconds until the instance will reach a stable state.
 # SMOOTH_TRANS:SetDirection
 CLIENT SMOOTH_TRANS:SetDirection( direction )
 ## Description
-This changes the direction of the transition; true is forward, false is backwards.
-The instance will retain its transition position after this function is called.
+This changes the direction of the transition; true is forward (0 to 1), false is backwards (1 to 0).
+The transition will retain its position after this function is called.
 ## Arguments
 * direction : Boolean
 
@@ -62,6 +62,6 @@ CLIENT SMOOTH_TRANS:SetDuration( duration )
 ## Description
 This changes the duration of the transition.
 
-The instance will NOT retain its transition position after this function is called (This is a feature that has yet to be implemented).
+The transition will NOT retain its position after this function is called (This is a feature that has yet to be implemented).
 ## Arguments
 * duration : Number
