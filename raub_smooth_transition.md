@@ -7,7 +7,7 @@ CLIENT SMOOTH_TRANS:create( duration )
 ## Description
 This creates a new instance of the SMOOTH_TRANS class.
 ## Arguments
-* duration: Number
+* duration : Number
 ## Returns
 * smooth_trans : SMOOTH_TRANS
 
@@ -53,7 +53,7 @@ CLIENT SMOOTH_TRANS:SetDirection( direction )
 This changes the direction of the transition; true is forward, false is backwards.
 The instance will retain its transition position after this function is called.
 ## Arguments
-* direction: Boolean
+* direction : Boolean
 
 ***
 
@@ -64,4 +64,4 @@ This changes the duration of the transition.
 
 The instance will NOT retain its transition position after this function is called (This is a feature that has yet to be implemented).
 ## Arguments
-* duration  : Number
+* duration : Number
