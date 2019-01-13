@@ -7,7 +7,7 @@ If you don't know what the debugoverlay module is, it's an extremely useful set 
 # debugoverlay.ThickLine
 SHARED debugoverlay.ThickLine( pos1, pos2, size, lifetime, color )
 ## Description
-This function is similar to [debugoverlay.Line](https://wiki.garrysmod.com/page/debugoverlay/Line), except that it uses a 3D rectangular prism for the line instead of an infinitely thin line (which can be difficult to see).
+This function is similar to [debugoverlay.Line](https://wiki.garrysmod.com/page/debugoverlay/Line), except that it uses a 3D rectangular prism for the line instead of an infinitely thin line (which can be difficult to see). This will ignore the depth buffer and draw over everything.
 ## Arguments
 * pos1 : Vector
 * pos2 : Vector
@@ -20,9 +20,11 @@ This function is similar to [debugoverlay.Line](https://wiki.garrysmod.com/page/
 # debugoverlay.Node
 SHARED debugoverlay.Node( pos, size, lifetime, color )
 ## Description
-This function [TODO]
+This is a convenience function for quickly drawing a cube. This will ignore the depth buffer and draw over everything.
 ## Arguments
 * pos : Vector
 * size : Number
 * lifetime : Number
 * color : Color
+
+
