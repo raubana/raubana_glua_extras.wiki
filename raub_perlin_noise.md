@@ -7,7 +7,9 @@ Each instance of this class can have its own unique seed value, so each instance
 # PERLIN_NOISE_GEN:create
 SHARED PERLIN_NOISE_GEN:create( speed, persistence, octaves, [seed] )
 ## Description
-This creates a new instance of the PERLIN_NOISE_GEN class. You can specify the seed or leave the argument blank, in which case a seed will be randomly generated. Bear in mind that generating perlin noise with this class can be expensive, and will get more expensive with each additional octave. It is recommended that, if you're generate perlin noise in real time, you do so sparingly.
+This creates a new instance of the PERLIN_NOISE_GEN class. You can specify the seed or leave the argument blank, in which case a seed will be randomly generated.
+
+Please bear in mind that generating perlin noise with this class can be expensive, and will get more expensive with each additional octave. It is recommended that, if you're generate perlin noise in real time, you do so sparingly.
 ## Arguments
 * speed : Number
 * persistence : Number
