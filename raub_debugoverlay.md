@@ -9,7 +9,7 @@ If you don't know what the debugoverlay module is, it's an extremely useful set 
 # debugoverlay.ThickLine
 SHARED debugoverlay.ThickLine( pos1, pos2, size, lifetime, color )
 ## Description
-This function is similar to debugoverlay.Line, except that it uses a 3D rectangular prism for the line instead of an infinitely thin line (which can be difficult to see).
+This function is similar to [debugoverlay.Line](https://wiki.garrysmod.com/page/debugoverlay/Line), except that it uses a 3D rectangular prism for the line instead of an infinitely thin line (which can be difficult to see).
 ## Arguments
 * pos1 : Vector
 * pos2 : Vector
