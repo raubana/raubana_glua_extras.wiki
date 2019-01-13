@@ -40,3 +40,16 @@ This function draws the outline of a circle.
 * lifetime : Number
 * color : Color
 * ignorez : Boolean
+
+***
+
+# debugoverlay.AAWireBox
+SHARED debugoverlay.AAWireBox( mins, maxs, lifetime, color, ignorez )
+## Description
+This function draws a wirebox that is aligned to the axes of the world.
+## Arguments
+* mins: Vector
+* maxs: Vector
+* lifetime : Number
+* color : Color
+* ignorez : Boolean
