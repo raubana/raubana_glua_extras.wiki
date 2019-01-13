@@ -27,4 +27,16 @@ This is a convenience function for quickly drawing a cube. This will ignore the 
 * lifetime : Number
 * color : Color
 
+***
 
+# debugoverlay.Circle
+SHARED debugoverlay.Circle( pos, angle, radius, lifetime, color, ignorez )
+## Description
+This function draws the outline of a circle.
+## Arguments
+* pos : Vector
+* angle : Angle
+* radius: Number
+* lifetime : Number
+* color : Color
+* ignorez : Boolean
