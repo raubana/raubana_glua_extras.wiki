@@ -15,3 +15,12 @@ This function is similar to [debugoverlay.Line](https://wiki.garrysmod.com/page/
 * lifetime : Number
 * color : Color
 
+# debugoverlay.Node
+SHARED debugoverlay.Node( pos, size, lifetime, color )
+## Description
+This function [TODO]
+## Arguments
+* pos : Vector
+* size : Number
+* lifetime : Number
+* color : Color
