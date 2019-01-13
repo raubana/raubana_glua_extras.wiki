@@ -20,8 +20,8 @@ Please bear in mind that generating perlin noise with this class can be expensiv
 
 ***
 
-# PERLIN_NOISE_GEN:GenPerlinNoise
-SHARED PERLIN_NOISE_GEN:GenPerlinNoise( x )
+# PERLIN_NOISE_GEN:gen
+SHARED PERLIN_NOISE_GEN:gen( x )
 ## Description
 This generates a perlin noise value from 0 to 1 for the given value X. Usually X will be an absolute time or displacement value.
 ## Arguments
